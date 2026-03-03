@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com a Psicóloga Érica Evangelista. Agende sua consulta por WhatsApp, telefone ou formulário. Atendimento presencial e online.">
+    <title>Contato - Érica Evangelista | Psicóloga</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { DEFAULT: '#dd7e6b', dark: '#c96854', light: '#e89b8c' },
+                        secondary: { DEFAULT: '#E8B4B8', dark: '#D89BA0', light: '#F5D4D7' },
+                        accent: '#F4E4C1',
+                        neutral: { 50: '#FAFBFC', 100: '#F5F7FA', 200: '#E4E7EB', 300: '#CBD2D9', 400: '#9AA5B1', 500: '#7B8794', 600: '#616E7C', 700: '#52606D', 800: '#3E4C59', 900: '#2C3E50' }
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-neutral-900 bg-neutral-50">
+    
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                        <span class="text-white font-serif font-bold text-xl">E</span>
+                    </div>
+                    <div class="hidden md:block">
+                        <p class="font-serif font-semibold text-lg text-neutral-900">Érica Evangelista</p>
+                        <p class="text-xs text-neutral-600">Psicóloga CRP 06/174139</p>
+                    </div>
+                </a>
+                
+                <ul class="hidden md:flex items-center space-x-8">
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                    <li><a href="terapias.html" class="nav-link">Terapias</a></li>
+                    <li><a href="local.html" class="nav-link">Local</a></li>
+                    <li><a href="contato.html" class="nav-link active">Contato</a></li>
+                </ul>
+                
+                <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                   target="_blank" 
+                   class="hidden md:flex items-center space-x-2 bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+                    <i data-lucide="calendar" class="w-5 h-5"></i>
+                    <span class="font-medium">Agendar Consulta</span>
+                </a>
+                
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-neutral-100 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+            
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <ul class="space-y-3">
+                    <li><a href="index.html" class="mobile-nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="mobile-nav-link">Sobre</a></li>
+                    <li><a href="terapias.html" class="mobile-nav-link">Terapias</a></li>
+                    <li><a href="local.html" class="mobile-nav-link">Local</a></li>
+                    <li><a href="contato.html" class="mobile-nav-link active">Contato</a></li>
+                    <li>
+                        <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                           target="_blank" 
+                           class="flex items-center justify-center space-x-2 bg-primary text-white px-6 py-3 rounded-full w-full">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                            <span class="font-medium">Agendar Consulta</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-primary-light/20 via-secondary-light/20 to-accent/30">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <h1 class="font-serif text-5xl md:text-6xl font-bold text-neutral-900 mb-6">Entre em Contato</h1>
+                <p class="text-xl text-neutral-700 max-w-2xl mx-auto">
+                    Será um prazer podermos conversar. Entre em contato para se informar e marcar uma consulta
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formas de Contato -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-8 mb-16">
+                    <div class="info-card text-center" data-aos="fade-up" data-aos-delay="0">
+                        <div class="w-16 h-16 bg-green-500/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="message-circle" class="w-8 h-8 text-green-500"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-neutral-900 mb-2">WhatsApp</h3>
+                        <p class="text-neutral-600 mb-4">(19) 99159-9367</p>
+                        <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                           target="_blank"
+                           class="inline-flex items-center space-x-2 text-green-500 hover:text-green-600 font-medium">
+                            <span>Enviar mensagem</span>
+                            <i data-lucide="external-link" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="info-card text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="phone" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-neutral-900 mb-2">Telefone</h3>
+                        <p class="text-neutral-600 mb-4">(19) 99159-9367</p>
+                        <a href="tel:+5519991599367" 
+                           class="inline-flex items-center space-x-2 text-primary hover:text-primary-dark font-medium">
+                            <span>Ligar agora</span>
+                            <i data-lucide="phone-call" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="info-card text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="map-pin" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-neutral-900 mb-2">Endereço</h3>
+                        <p class="text-neutral-600 mb-4 text-sm">
+                            Alameda Ver. João Cantarelli, 499<br>
+                            Artur Nogueira - SP
+                        </p>
+                        <a href="local.html" 
+                           class="inline-flex items-center space-x-2 text-primary hover:text-primary-dark font-medium">
+                            <span>Ver localização</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de Contato -->
+    <section class="py-20 bg-neutral-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12" data-aos="fade-up">
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-neutral-900 mb-4">Envie uma Mensagem</h2>
+                    <p class="text-lg text-neutral-600">
+                        Preencha o formulário abaixo e entrarei em contato o mais breve possível
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-2xl shadow-lg p-8 md:p-12" data-aos="fade-up" data-aos-delay="200">
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="form-label">Nome Completo *</label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    required
+                                    class="form-input"
+                                    placeholder="Seu nome completo">
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="form-label">E-mail *</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    required
+                                    class="form-input"
+                                    placeholder="seu@email.com">
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="phone" class="form-label">Telefone/WhatsApp *</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    required
+                                    class="form-input"
+                                    placeholder="(00) 00000-0000">
+                            </div>
+                            
+                            <div>
+                                <label for="service" class="form-label">Tipo de Atendimento</label>
+                                <select 
+                                    id="service" 
+                                    name="service"
+                                    class="form-select">
+                                    <option value="">Selecione uma opção</option>
+                                    <option value="individual">Terapia Individual</option>
+                                    <option value="casal">Terapia de Casal</option>
+                                    <option value="online">Terapia Online</option>
+                                    <option value="informacao">Apenas informação</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="form-label">Mensagem *</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                rows="5" 
+                                required
+                                class="form-textarea"
+                                placeholder="Conte um pouco sobre o que você precisa..."></textarea>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3">
+                            <input 
+                                type="checkbox" 
+                                id="privacy" 
+                                name="privacy" 
+                                required
+                                class="mt-1 w-4 h-4 text-primary border-neutral-300 rounded focus:ring-primary">
+                            <label for="privacy" class="text-sm text-neutral-600">
+                                Concordo com o tratamento dos meus dados pessoais de acordo com a LGPD e 
+                                autorizo o contato para agendamento de consulta.
+                            </label>
+                        </div>
+                        
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button 
+                                type="submit"
+                                class="btn-primary flex items-center justify-center space-x-2 flex-1">
+                                <i data-lucide="send" class="w-5 h-5"></i>
+                                <span>Enviar Mensagem</span>
+                            </button>
+                            <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                               target="_blank"
+                               class="btn-secondary flex items-center justify-center space-x-2 flex-1">
+                                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                <span>Ou envie via WhatsApp</span>
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horários de Atendimento -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-neutral-900 mb-12 text-center" data-aos="fade-up">
+                    Horários de Atendimento
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-neutral-50 rounded-xl p-8" data-aos="fade-up" data-aos-delay="0">
+                        <div class="flex items-center space-x-4 mb-6">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i data-lucide="calendar" class="w-6 h-6 text-primary"></i>
+                            </div>
+                            <h3 class="font-serif text-xl font-semibold text-neutral-900">Atendimento Presencial</h3>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center py-2 border-b border-neutral-200">
+                                <span class="text-neutral-700 font-medium">Segunda a Sexta</span>
+                                <span class="text-neutral-600">08:00 - 18:00</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2 border-b border-neutral-200">
+                                <span class="text-neutral-700 font-medium">Sábado</span>
+                                <span class="text-neutral-600">08:00 - 12:00</span>
+                            </div>
+                            <div class="flex justify-between items-center py-2">
+                                <span class="text-neutral-700 font-medium">Domingo</span>
+                                <span class="text-neutral-600">Fechado</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-neutral-50 rounded-xl p-8" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex items-center space-x-4 mb-6">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i data-lucide="video" class="w-6 h-6 text-primary"></i>
+                            </div>
+                            <h3 class="font-serif text-xl font-semibold text-neutral-900">Atendimento Online</h3>
+                        </div>
+                        <div class="space-y-4">
+                            <p class="text-neutral-600">
+                                Horários flexíveis de acordo com sua disponibilidade. 
+                                Entre em contato para verificar os horários disponíveis.
+                            </p>
+                            <div class="bg-primary/5 rounded-lg p-4">
+                                <p class="text-sm text-neutral-700">
+                                    <strong>Nota:</strong> Atendimento online disponível para todo o Brasil, 
+                                    com a mesma qualidade do presencial.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 bg-accent/30 rounded-xl p-6 text-center" data-aos="fade-up" data-aos-delay="200">
+                    <p class="text-neutral-700">
+                        <i data-lucide="info" class="w-5 h-5 inline-block mr-2"></i>
+                        <strong>Importante:</strong> Os atendimentos são realizados mediante agendamento prévio. 
+                        Entre em contato para verificar disponibilidade.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Rápido -->
+    <section class="py-20 bg-neutral-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-neutral-900 mb-12 text-center" data-aos="fade-up">
+                    Perguntas Frequentes
+                </h2>
+                
+                <div class="space-y-4">
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="0">
+                        <div class="accordion-header">
+                            <h3 class="font-semibold text-neutral-900">Como faço para agendar uma consulta?</h3>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-neutral-600 accordion-icon transition-transform"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Você pode agendar através do WhatsApp (19) 99159-9367, ligando diretamente, 
+                                ou preenchendo o formulário de contato acima. Responderei o mais breve possível.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="accordion-header">
+                            <h3 class="font-semibold text-neutral-900">Qual o tempo de resposta?</h3>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-neutral-600 accordion-icon transition-transform"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Geralmente respondo em até 24 horas úteis. Para urgências, 
+                                recomendo entrar em contato via WhatsApp para resposta mais rápida.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="accordion-header">
+                            <h3 class="font-semibold text-neutral-900">Posso fazer uma consulta de avaliação?</h3>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-neutral-600 accordion-icon transition-transform"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Sim! A primeira consulta serve como avaliação inicial, onde conversaremos sobre 
+                                suas necessidades e expectativas, e você poderá tirar todas as suas dúvidas sobre o processo terapêutico.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="accordion-header">
+                            <h3 class="font-semibold text-neutral-900">Atende por convênio?</h3>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-neutral-600 accordion-icon transition-transform"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Entre em contato para verificar as opções de pagamento e possibilidades de 
+                                reembolso pelo seu plano de saúde. Forneço recibos para solicitação de reembolso.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-neutral-900 mb-8 text-center" data-aos="fade-up">
+                    Localização
+                </h2>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.5!2d-47.1786!3d-22.5733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDM0JzIzLjkiUyA0N8KwMTAnNDMuMCJX!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <div class="text-center mt-6">
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=Alameda+Ver.+João+Cantarelli,+499,+Artur+Nogueira+-+SP" 
+                           target="_blank"
+                           class="btn-primary inline-flex items-center space-x-2">
+                            <i data-lucide="navigation" class="w-5 h-5"></i>
+                            <span>Como Chegar</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="py-20 bg-gradient-to-br from-primary to-primary-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center" data-aos="zoom-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6">
+                    Vamos Conversar?
+                </h2>
+                <p class="text-xl mb-8 text-white/90">
+                    Estou à disposição para ajudá-lo em sua jornada de autoconhecimento e bem-estar
+                </p>
+                <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                   target="_blank"
+                   class="inline-flex items-center space-x-2 bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-neutral-50 transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:scale-105">
+                    <i data-lucide="message-circle" class="w-6 h-6"></i>
+                    <span>Entrar em Contato via WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-4 gap-8 mb-8">
+                    <div>
+                        <h3 class="font-serif text-xl font-semibold mb-4">Érica Evangelista</h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">
+                            Psicóloga CRP 06/174139<br>
+                            Especialista em Terapia Cognitivo Comportamental
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Links Rápidos</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li><a href="index.html" class="text-neutral-400 hover:text-white transition-colors">Início</a></li>
+                            <li><a href="sobre.html" class="text-neutral-400 hover:text-white transition-colors">Sobre</a></li>
+                            <li><a href="terapias.html" class="text-neutral-400 hover:text-white transition-colors">Terapias</a></li>
+                            <li><a href="local.html" class="text-neutral-400 hover:text-white transition-colors">Local</a></li>
+                            <li><a href="contato.html" class="text-neutral-400 hover:text-white transition-colors">Contato</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Contato</h3>
+                        <ul class="space-y-2 text-sm text-neutral-400">
+                            <li class="flex items-start space-x-2">
+                                <i data-lucide="map-pin" class="w-4 h-4 mt-1 flex-shrink-0"></i>
+                                <span>Alameda Ver. João Cantarelli, 499<br>Artur Nogueira - SP</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="phone" class="w-4 h-4 flex-shrink-0"></i>
+                                <span>(19) 99159-9367</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Horário de Atendimento</h3>
+                        <p class="text-sm text-neutral-400">
+                            Segunda a Sexta<br>
+                            08:00 - 18:00
+                        </p>
+                        <p class="text-sm text-neutral-400 mt-2">
+                            Sábado<br>
+                            08:00 - 12:00
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="border-t border-neutral-800 pt-8 text-center text-sm text-neutral-400">
+                    <p>&copy; 2024 Érica Capato Evangelista - Psicóloga. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+       target="_blank"
+       class="whatsapp-float"
+       aria-label="Contato via WhatsApp">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

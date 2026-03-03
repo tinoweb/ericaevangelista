@@ -1,0 +1,413 @@
+/* 
+ * MELHORIAS PROFISSIONAIS - CSS AVANÇADO
+ * Efeitos visuais premium para um site de alto nível
+ */
+
+/* ========================================
+   ANIMAÇÕES PERSONALIZADAS
+   ======================================== */
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 20px rgba(74, 144, 164, 0.3); }
+    50% { box-shadow: 0 0 30px rgba(74, 144, 164, 0.6); }
+}
+
+@keyframes gradient-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes slide-up {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================================
+   EFEITOS DE HOVER PREMIUM
+   ======================================== */
+
+.service-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(74, 144, 164, 0.1), transparent);
+    transition: left 0.5s;
+}
+
+.service-card:hover::before {
+    left: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(74, 144, 164, 0.2);
+}
+
+/* ========================================
+   BOTÕES PREMIUM
+   ======================================== */
+
+.btn-primary,
+.btn-secondary {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.btn-primary::before,
+.btn-secondary::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+    z-index: -1;
+}
+
+.btn-primary:hover::before,
+.btn-secondary:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* Efeito de brilho ao passar o mouse */
+.btn-primary::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        45deg,
+        transparent,
+        rgba(255, 255, 255, 0.1),
+        transparent
+    );
+    transform: rotate(45deg);
+    transition: all 0.5s;
+}
+
+.btn-primary:hover::after {
+    left: 100%;
+}
+
+/* ========================================
+   CARDS COM EFEITO GLASSMORPHISM
+   ======================================== */
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* ========================================
+   GRADIENTES ANIMADOS
+   ======================================== */
+
+.gradient-animated {
+    background: linear-gradient(
+        -45deg,
+        #dd7e6b,
+        #e89b8c,
+        #E8B4B8,
+        #F4E4C1
+    );
+    background-size: 400% 400%;
+    animation: gradient-shift 15s ease infinite;
+}
+
+/* ========================================
+   TEXTO COM GRADIENTE
+   ======================================== */
+
+.gradient-text {
+    background: linear-gradient(135deg, #dd7e6b 0%, #e89b8c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ========================================
+   SOMBRAS PROFISSIONAIS
+   ======================================== */
+
+.shadow-soft {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.shadow-medium {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.shadow-strong {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.16);
+}
+
+.shadow-premium {
+    box-shadow: 
+        0 2px 4px rgba(0, 0, 0, 0.05),
+        0 8px 16px rgba(0, 0, 0, 0.1),
+        0 16px 32px rgba(0, 0, 0, 0.05);
+}
+
+/* ========================================
+   IMAGENS COM EFEITO PARALLAX
+   ======================================== */
+
+.parallax-image {
+    transition: transform 0.3s ease-out;
+}
+
+.parallax-image:hover {
+    transform: scale(1.05);
+}
+
+/* ========================================
+   LOADING STATES
+   ======================================== */
+
+.skeleton {
+    background: linear-gradient(
+        90deg,
+        #f0f0f0 25%,
+        #e0e0e0 50%,
+        #f0f0f0 75%
+    );
+    background-size: 200% 100%;
+    animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+/* ========================================
+   BADGES E TAGS
+   ======================================== */
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.badge-primary {
+    background: linear-gradient(135deg, #dd7e6b, #e89b8c);
+    color: white;
+}
+
+.badge-outline {
+    background: transparent;
+    border: 2px solid #dd7e6b;
+    color: #dd7e6b;
+}
+
+.badge:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(74, 144, 164, 0.3);
+}
+
+/* ========================================
+   DIVISORES DECORATIVOS
+   ======================================== */
+
+.divider-gradient {
+    height: 2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #dd7e6b,
+        transparent
+    );
+    margin: 2rem 0;
+}
+
+.divider-dots::before {
+    content: '• • •';
+    display: block;
+    text-align: center;
+    color: #dd7e6b;
+    font-size: 1.5rem;
+    letter-spacing: 1rem;
+    margin: 2rem 0;
+}
+
+/* ========================================
+   TOOLTIPS PERSONALIZADOS
+   ======================================== */
+
+[data-tooltip] {
+    position: relative;
+    cursor: help;
+}
+
+[data-tooltip]::before {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-8px);
+    padding: 0.5rem 1rem;
+    background: #2C3E50;
+    color: white;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s, transform 0.3s;
+    z-index: 1000;
+}
+
+[data-tooltip]:hover::before {
+    opacity: 1;
+    transform: translateX(-50%) translateY(-4px);
+}
+
+/* ========================================
+   SCROLL SUAVE E PERSONALIZADO
+   ======================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #dd7e6b, #e89b8c);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2E6B7F;
+}
+
+/* ========================================
+   SELEÇÃO DE TEXTO PERSONALIZADA
+   ======================================== */
+
+::selection {
+    background: #dd7e6b;
+    color: white;
+}
+
+::-moz-selection {
+    background: #dd7e6b;
+    color: white;
+}
+
+/* ========================================
+   FOCUS STATES ACESSÍVEIS
+   ======================================== */
+
+*:focus {
+    outline: 2px solid #dd7e6b;
+    outline-offset: 2px;
+}
+
+*:focus:not(:focus-visible) {
+    outline: none;
+}
+
+*:focus-visible {
+    outline: 2px solid #dd7e6b;
+    outline-offset: 2px;
+}
+
+/* ========================================
+   TRANSIÇÕES GLOBAIS SUAVES
+   ======================================== */
+
+* {
+    transition-property: background-color, border-color, color, fill, stroke, opacity, box-shadow, transform;
+    transition-duration: 200ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ========================================
+   RESPONSIVIDADE PREMIUM
+   ======================================== */
+
+@media (max-width: 768px) {
+    .service-card:hover {
+        transform: none;
+    }
+    
+    .parallax-image:hover {
+        transform: none;
+    }
+}
+
+/* ========================================
+   MODO ESCURO - DESABILITADO
+   ======================================== */
+
+/* Modo escuro removido para manter sempre cores claras e profissionais */
+
+/* ========================================
+   IMPRESSÃO
+   ======================================== */
+
+@media print {
+    .whatsapp-float,
+    .btn-primary,
+    .btn-secondary {
+        display: none !important;
+    }
+}
+
+/* ========================================
+   ACESSIBILIDADE - REDUÇÃO DE MOVIMENTO
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

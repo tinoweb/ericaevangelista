@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça Érica Capato Evangelista, Psicóloga CRP 06/174139, especialista em Terapia Cognitivo Comportamental. Formação, experiência e abordagem terapêutica.">
+    <title>Sobre - Érica Evangelista | Psicóloga CRP 06/174139</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/luxury-style.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { DEFAULT: '#dd7e6b', dark: '#c96854', light: '#e89b8c' },
+                        secondary: { DEFAULT: '#E8B4B8', dark: '#D89BA0', light: '#F5D4D7' },
+                        accent: '#F4E4C1',
+                        neutral: { 50: '#FAFBFC', 100: '#F5F7FA', 200: '#E4E7EB', 300: '#CBD2D9', 400: '#9AA5B1', 500: '#7B8794', 600: '#616E7C', 700: '#52606D', 800: '#3E4C59', 900: '#2C3E50' }
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-neutral-900 bg-neutral-50">
+    
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                        <span class="text-white font-serif font-bold text-xl">E</span>
+                    </div>
+                    <div class="hidden md:block">
+                        <p class="font-serif font-semibold text-lg text-neutral-900">Érica Evangelista</p>
+                        <p class="text-xs text-neutral-600">Psicóloga CRP 06/174139</p>
+                    </div>
+                </a>
+                
+                <ul class="hidden md:flex items-center space-x-8">
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link active">Sobre</a></li>
+                    <li><a href="terapias.html" class="nav-link">Terapias</a></li>
+                    <li><a href="local.html" class="nav-link">Local</a></li>
+                    <li><a href="contato.html" class="nav-link">Contato</a></li>
+                </ul>
+                
+                <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                   target="_blank" 
+                   class="hidden md:flex items-center space-x-2 bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+                    <i data-lucide="calendar" class="w-5 h-5"></i>
+                    <span class="font-medium">Agendar Consulta</span>
+                </a>
+                
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-neutral-100 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+            
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <ul class="space-y-3">
+                    <li><a href="index.html" class="mobile-nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="mobile-nav-link active">Sobre</a></li>
+                    <li><a href="terapias.html" class="mobile-nav-link">Terapias</a></li>
+                    <li><a href="local.html" class="mobile-nav-link">Local</a></li>
+                    <li><a href="contato.html" class="mobile-nav-link">Contato</a></li>
+                    <li>
+                        <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                           target="_blank" 
+                           class="flex items-center justify-center space-x-2 bg-primary text-white px-6 py-3 rounded-full w-full">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                            <span class="font-medium">Agendar Consulta</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-primary-light/20 via-secondary-light/20 to-accent/30">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <h1 class="font-serif text-5xl md:text-6xl font-bold text-neutral-900 mb-6">Sobre Mim</h1>
+                <p class="text-xl text-neutral-700 max-w-2xl mx-auto">
+                    Conheça minha trajetória profissional e minha abordagem terapêutica
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Biografia Section -->
+    <section class="py-20 bg-gradient-to-br from-neutral-50 via-white to-neutral-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+                    <div data-aos="fade-right">
+                        <div class="relative">
+                            <!-- Efeito de fundo decorativo -->
+                            <div class="absolute -inset-4 bg-gradient-to-r from-primary/20 to-secondary/20 rounded-3xl transform rotate-3"></div>
+                            <!-- Container da imagem -->
+                            <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                                <img src="images/psicologa-erica.jpg" 
+                                     alt="Érica Evangelista - Psicóloga CRP 06/174139" 
+                                     class="w-full h-auto object-cover"
+                                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <!-- Fallback -->
+                                <div class="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-2xl p-8 h-96 items-center justify-center" style="display:none;">
+                                    <i data-lucide="user" class="w-48 h-48 text-primary/30"></i>
+                                </div>
+                            </div>
+                            <!-- Badge CRP -->
+                            <div class="absolute -bottom-4 -right-4 bg-white rounded-2xl shadow-xl px-6 py-3 border-2 border-primary/20">
+                                <p class="text-xs text-neutral-600 font-medium">Psicóloga</p>
+                                <p class="text-sm font-bold text-primary">CRP 06/174139</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div data-aos="fade-left">
+                        <div class="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-semibold mb-4">
+                            Especialista em TCC
+                        </div>
+                        <h2 class="font-serif text-4xl md:text-5xl font-bold text-neutral-900 mb-4">Érica Capato Evangelista</h2>
+                        <p class="text-lg text-primary-dark font-semibold mb-6">Psicóloga CRP: 06/174139</p>
+                        
+                        <div class="space-y-4 text-neutral-700 leading-relaxed text-lg">
+                            <p>
+                                Olá, sou <strong>Érica Capato Evangelista</strong>, Psicóloga (CRP 06/174139), 
+                                Pós Graduada em Terapia Cognitivo Comportamental (TCC).
+                            </p>
+                            <p>
+                                Atuo com atendimento clínico presencial na cidade Artur Nogueira/SP e também realizo 
+                                atendimento online em qualquer região, direcionados a adolescentes, adultos e casais.
+                            </p>
+                            <p>
+                                Os atendimentos são realizados a partir dos princípios da Terapia Cognitivo Comportamental (TCC), 
+                                afim de construir junto com o paciente mecanismos para resolução de seus problemas, bem como, 
+                                a melhora da sua qualidade de vida.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Missão e Valores -->
+                <div class="grid md:grid-cols-3 gap-8 mb-20" data-aos="fade-up">
+                    <div class="info-card text-center">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="target" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-neutral-900 mb-3">Missão</h3>
+                        <p class="text-neutral-600">
+                            Ajudar pessoas a criarem condições para melhorar suas vidas através do autoconhecimento 
+                            e transformação pessoal.
+                        </p>
+                    </div>
+                    
+                    <div class="info-card text-center">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="eye" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-neutral-900 mb-3">Visão</h3>
+                        <p class="text-neutral-600">
+                            Ser referência em atendimento psicológico humanizado, promovendo saúde mental 
+                            e bem-estar emocional.
+                        </p>
+                    </div>
+                    
+                    <div class="info-card text-center">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="heart" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-semibold text-neutral-900 mb-3">Valores</h3>
+                        <p class="text-neutral-600">
+                            Empatia, acolhimento, ética profissional, respeito à singularidade 
+                            e compromisso com a transformação.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Formação -->
+                <div class="mb-20" data-aos="fade-up">
+                    <h2 class="font-serif text-3xl font-bold text-neutral-900 mb-8 text-center">Formação Acadêmica</h2>
+                    <div class="max-w-3xl mx-auto">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="bg-white p-6 rounded-xl shadow-md">
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">Pós-Graduação em Terapia Cognitivo Comportamental</h3>
+                                <p class="text-primary-dark font-medium mb-2">Especialização em TCC</p>
+                                <p class="text-neutral-600 text-sm">
+                                    Formação especializada em Terapia Cognitivo Comportamental, abordagem baseada em evidências 
+                                    científicas para tratamento de diversos transtornos psicológicos.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="bg-white p-6 rounded-xl shadow-md">
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">Graduação em Psicologia</h3>
+                                <p class="text-primary-dark font-medium mb-2">Bacharelado e Licenciatura</p>
+                                <p class="text-neutral-600 text-sm">
+                                    Formação completa em Psicologia com habilitação para atendimento clínico e atuação profissional.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="bg-white p-6 rounded-xl shadow-md">
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">Formação Continuada</h3>
+                                <p class="text-primary-dark font-medium mb-2">Atualização Profissional</p>
+                                <p class="text-neutral-600 text-sm">
+                                    Participação regular em cursos, workshops e congressos para atualização constante 
+                                    nas melhores práticas da psicologia clínica.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Áreas de Atuação -->
+                <div data-aos="fade-up">
+                    <h2 class="font-serif text-3xl font-bold text-neutral-900 mb-8 text-center">Áreas de Atuação</h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="info-card">
+                            <div class="flex items-start space-x-3">
+                                <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900 mb-1">Transtornos de Ansiedade</h3>
+                                    <p class="text-sm text-neutral-600">Tratamento especializado para ansiedade generalizada e fobias</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="flex items-start space-x-3">
+                                <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900 mb-1">Síndrome do Pânico</h3>
+                                    <p class="text-sm text-neutral-600">Acompanhamento para controle de crises de pânico</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="flex items-start space-x-3">
+                                <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900 mb-1">Transtornos de Humor</h3>
+                                    <p class="text-sm text-neutral-600">Depressão, bipolaridade e alterações de humor</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="flex items-start space-x-3">
+                                <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900 mb-1">Síndrome de Burnout</h3>
+                                    <p class="text-sm text-neutral-600">Esgotamento profissional e estresse ocupacional</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="flex items-start space-x-3">
+                                <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900 mb-1">Conflitos de Relacionamento</h3>
+                                    <p class="text-sm text-neutral-600">Terapia individual e de casal para relacionamentos</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <div class="flex items-start space-x-3">
+                                <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-1"></i>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900 mb-1">Autoconhecimento</h3>
+                                    <p class="text-sm text-neutral-600">Desenvolvimento pessoal e crescimento interno</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Abordagem Terapêutica -->
+    <section class="py-20 bg-neutral-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto" data-aos="fade-up">
+                <h2 class="font-serif text-3xl font-bold text-neutral-900 mb-8 text-center">Minha Abordagem Terapêutica</h2>
+                
+                <div class="bg-white rounded-2xl p-8 md:p-12 shadow-lg mb-8">
+                    <div class="prose prose-lg max-w-none">
+                        <p class="text-neutral-700 leading-relaxed mb-6">
+                            A <strong>Psicoterapia</strong> é um espaço seguro, acolhedor, onde há o encontro do terapeuta 
+                            com o paciente e este é ouvido atentamente sobre suas dores emocionais, demandas e dificuldades 
+                            diante da vida.
+                        </p>
+                        
+                        <p class="text-neutral-700 leading-relaxed mb-6">
+                            Dessa forma, é possível ressignificar sua história e ter uma perspectiva diferente, proporcionando 
+                            um processo de crescimento interno, amadurecimento emocional e o autoconhecimento.
+                        </p>
+                        
+                        <div class="bg-primary/5 border-l-4 border-primary p-6 rounded-r-lg my-8">
+                            <p class="text-neutral-800 italic">
+                                "Gosto muito do exemplo da borboleta, que através do processo de metamorfose, experimenta uma 
+                                mudança radical na natureza de sua existência. Essa mudança ocorre de dentro para fora, 
+                                resultando em uma realidade bem mais leve, com diferentes possibilidades de agir diante das 
+                                circunstâncias e proporcionando uma melhor qualidade de vida."
+                            </p>
+                        </div>
+                        
+                        <p class="text-neutral-700 leading-relaxed mb-6">
+                            A terapia pode te ajudar a enfrentar as situações críticas de uma forma mais leve e assertiva, 
+                            para que desta forma, você não se torne refém dos sentimentos negativos e sintomas que afetam a sua vida.
+                        </p>
+                        
+                        <p class="text-neutral-700 leading-relaxed font-semibold">
+                            Convido você, a se permitir viver este processo!
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <a href="contato.html" class="btn-primary inline-flex items-center space-x-2">
+                        <i data-lucide="calendar" class="w-5 h-5"></i>
+                        <span>Agendar uma Consulta</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-4 gap-8 mb-8">
+                    <div>
+                        <h3 class="font-serif text-xl font-semibold mb-4">Érica Evangelista</h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">
+                            Psicóloga CRP 06/174139<br>
+                            Especialista em Terapia Cognitivo Comportamental
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Links Rápidos</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li><a href="index.html" class="text-neutral-400 hover:text-white transition-colors">Início</a></li>
+                            <li><a href="sobre.html" class="text-neutral-400 hover:text-white transition-colors">Sobre</a></li>
+                            <li><a href="terapias.html" class="text-neutral-400 hover:text-white transition-colors">Terapias</a></li>
+                            <li><a href="local.html" class="text-neutral-400 hover:text-white transition-colors">Local</a></li>
+                            <li><a href="contato.html" class="text-neutral-400 hover:text-white transition-colors">Contato</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Contato</h3>
+                        <ul class="space-y-2 text-sm text-neutral-400">
+                            <li class="flex items-start space-x-2">
+                                <i data-lucide="map-pin" class="w-4 h-4 mt-1 flex-shrink-0"></i>
+                                <span>Alameda Ver. João Cantarelli, 499<br>Artur Nogueira - SP</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="phone" class="w-4 h-4 flex-shrink-0"></i>
+                                <span>(19) 99159-9367</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Horário de Atendimento</h3>
+                        <p class="text-sm text-neutral-400">
+                            Segunda a Sexta<br>
+                            08:00 - 18:00
+                        </p>
+                        <p class="text-sm text-neutral-400 mt-2">
+                            Sábado<br>
+                            08:00 - 12:00
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="border-t border-neutral-800 pt-8 text-center text-sm text-neutral-400">
+                    <p>&copy; 2024 Érica Capato Evangelista - Psicóloga. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+       target="_blank"
+       class="whatsapp-float"
+       aria-label="Contato via WhatsApp">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Érica Capato Evangelista - Psicóloga CRP 06/174139. Atendimento presencial em Artur Nogueira/SP e online. Especialista em Terapia Cognitivo Comportamental (TCC).">
+    <meta name="keywords" content="psicóloga, artur nogueira, terapia cognitivo comportamental, TCC, psicoterapia online, terapia de casal">
+    <meta name="author" content="Érica Capato Evangelista">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Érica Evangelista - Psicóloga CRP 06/174139">
+    <meta property="og:description" content="Psicóloga especializada em TCC. Atendimento presencial e online.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.ericaevangelista.com">
+    
+    <title>Érica Evangelista - Psicóloga | Artur Nogueira SP</title>
+    
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS - Animate On Scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/luxury-style.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#dd7e6b',
+                            dark: '#c96854',
+                            light: '#e89b8c'
+                        },
+                        secondary: {
+                            DEFAULT: '#f5d4d7',
+                            dark: '#e8b4b8',
+                            light: '#fae8ea'
+                        },
+                        accent: '#f4e4c1',
+                        neutral: {
+                            50: '#FAFBFC',
+                            100: '#F5F7FA',
+                            200: '#E4E7EB',
+                            300: '#CBD2D9',
+                            400: '#9AA5B1',
+                            500: '#7B8794',
+                            600: '#616E7C',
+                            700: '#52606D',
+                            800: '#3E4C59',
+                            900: '#2C3E50'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-neutral-900 bg-neutral-50">
+    
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                        <span class="text-white font-serif font-bold text-xl">E</span>
+                    </div>
+                    <div class="hidden md:block">
+                        <p class="font-serif font-semibold text-lg text-neutral-900">Érica Evangelista</p>
+                        <p class="text-xs text-neutral-600">Psicóloga CRP 06/174139</p>
+                    </div>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <ul class="hidden md:flex items-center space-x-8">
+                    <li><a href="index.html" class="nav-link active">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                    <li><a href="terapias.html" class="nav-link">Terapias</a></li>
+                    <li><a href="local.html" class="nav-link">Local</a></li>
+                    <li><a href="contato.html" class="nav-link">Contato</a></li>
+                </ul>
+                
+                <!-- CTA Button -->
+                <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                   target="_blank" 
+                   class="hidden md:flex items-center space-x-2 bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+                    <i data-lucide="calendar" class="w-5 h-5"></i>
+                    <span class="font-medium">Agendar Consulta</span>
+                </a>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-neutral-100 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <ul class="space-y-3">
+                    <li><a href="index.html" class="mobile-nav-link active">Início</a></li>
+                    <li><a href="sobre.html" class="mobile-nav-link">Sobre</a></li>
+                    <li><a href="terapias.html" class="mobile-nav-link">Terapias</a></li>
+                    <li><a href="local.html" class="mobile-nav-link">Local</a></li>
+                    <li><a href="contato.html" class="mobile-nav-link">Contato</a></li>
+                    <li>
+                        <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                           target="_blank" 
+                           class="flex items-center justify-center space-x-2 bg-primary text-white px-6 py-3 rounded-full w-full">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                            <span class="font-medium">Agendar Consulta</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <!-- Background Image -->
+        <div class="absolute inset-0">
+            <img src="images/clinica-foto-1.jpg" alt="Clínica" class="w-full h-full object-cover" onerror="this.style.display='none';">
+            <div class="absolute inset-0 bg-gradient-to-br from-black/70 via-black/60 to-black/70"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <div data-aos="fade-up" data-aos-duration="800">
+                    <div class="inline-block px-6 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full mb-6">
+                        <p class="text-sm md:text-base text-white/90 font-medium tracking-wider uppercase">Psicologia Clínica de Excelência</p>
+                    </div>
+                    <h1 class="font-serif text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight drop-shadow-2xl">
+                        Érica Capato Evangelista
+                    </h1>
+                    <p class="text-xl md:text-2xl text-white/90 font-light mb-4 tracking-wide">
+                        CRP: 06/174139
+                    </p>
+                    <div class="w-24 h-1 bg-gradient-to-r from-transparent via-white/60 to-transparent mx-auto mb-8"></div>
+                    <p class="text-lg md:text-xl text-white/80 mb-8 max-w-2xl mx-auto font-light leading-relaxed">
+                        Especialista em Terapia Cognitivo Comportamental<br>
+                        <span class="text-base text-white/70">Atendimento Presencial e Online</span>
+                    </p>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="200" data-aos-duration="800" class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+                    <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                       target="_blank"
+                       class="group relative px-8 py-4 bg-white text-neutral-900 rounded-full font-semibold text-lg overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-2xl flex items-center space-x-3">
+                        <span class="absolute inset-0 bg-gradient-to-r from-primary to-primary-dark opacity-0 group-hover:opacity-10 transition-opacity"></span>
+                        <i data-lucide="message-circle" class="w-5 h-5 relative z-10"></i>
+                        <span class="relative z-10">Agendar Consulta</span>
+                    </a>
+                    <a href="#sobre" class="group px-8 py-4 bg-white/10 backdrop-blur-md border-2 border-white/30 text-white rounded-full font-semibold text-lg transition-all duration-300 hover:bg-white/20 hover:border-white/50 hover:scale-105 flex items-center space-x-3">
+                        <i data-lucide="user" class="w-5 h-5"></i>
+                        <span>Conheça Mais</span>
+                    </a>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="400" data-aos-duration="800" class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-3xl mx-auto">
+                    <div class="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 hover:bg-white/10 hover:border-white/20 transition-all duration-500 transform hover:-translate-y-2">
+                        <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-white/20 transition-all duration-300">
+                            <i data-lucide="map-pin" class="w-7 h-7 text-white"></i>
+                        </div>
+                        <h3 class="font-semibold text-white text-lg mb-2">Presencial</h3>
+                        <p class="text-sm text-white/70">Artur Nogueira, SP</p>
+                    </div>
+                    <div class="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 hover:bg-white/10 hover:border-white/20 transition-all duration-500 transform hover:-translate-y-2">
+                        <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-white/20 transition-all duration-300">
+                            <i data-lucide="video" class="w-7 h-7 text-white"></i>
+                        </div>
+                        <h3 class="font-semibold text-white text-lg mb-2">Online</h3>
+                        <p class="text-sm text-white/70">Atendimento em todo Brasil</p>
+                    </div>
+                    <div class="group bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 hover:bg-white/10 hover:border-white/20 transition-all duration-500 transform hover:-translate-y-2">
+                        <div class="w-14 h-14 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-white/20 transition-all duration-300">
+                            <i data-lucide="heart" class="w-7 h-7 text-white"></i>
+                        </div>
+                        <h3 class="font-semibold text-white text-lg mb-2">Acolhimento</h3>
+                        <p class="text-sm text-white/70">Espaço seguro e empático</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <div class="w-12 h-12 bg-white/10 backdrop-blur-md border border-white/20 rounded-full flex items-center justify-center">
+                <i data-lucide="chevron-down" class="w-6 h-6 text-white"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-20 bg-gradient-to-br from-neutral-50 via-white to-neutral-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div data-aos="fade-right">
+                        <div class="relative">
+                            <!-- Efeito decorativo -->
+                            <div class="absolute -inset-4 bg-gradient-to-r from-primary/20 to-secondary/20 rounded-3xl transform rotate-3"></div>
+                            <!-- Container da imagem -->
+                            <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+                                <img src="images/psicologa-erica.jpg" alt="Érica Evangelista - Psicóloga CRP 06/174139" class="w-full h-auto object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <!-- Fallback -->
+                                <div class="bg-gradient-to-br from-primary/10 to-secondary/10 rounded-2xl p-8 h-96 items-center justify-center" style="display:none;">
+                                    <i data-lucide="user" class="w-48 h-48 text-primary/30"></i>
+                                </div>
+                            </div>
+                            <!-- Badge CRP -->
+                            <div class="absolute -bottom-4 -right-4 bg-white rounded-2xl shadow-xl px-6 py-3 border-2 border-primary/20">
+                                <p class="text-xs text-neutral-600 font-medium">Psicóloga</p>
+                                <p class="text-sm font-bold text-primary">CRP 06/174139</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div data-aos="fade-left" data-aos-duration="800">
+                        <div class="inline-block px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-semibold mb-4">
+                            Psicóloga Clínica
+                        </div>
+                        <h2 class="font-serif text-4xl md:text-5xl font-bold text-neutral-900 mb-6">Érica Capato Evangelista</h2>
+                        <div class="space-y-4 text-neutral-700 leading-relaxed">
+                            <p>
+                                Olá, meu nome é <strong>Érica Capato Evangelista</strong>, sou Psicóloga clínica, 
+                                meu CRP é 06/174139, e meu consultório está localizado na cidade de Artur Nogueira, SP.
+                            </p>
+                            <p>
+                                Meu trabalho é ajudar as pessoas a criarem condições para melhorar suas vidas. 
+                                Tenho acompanhado pessoas em seus processos de autoconhecimento e transformação pessoal, 
+                                servindo como apoio psicológico para que possam enfrentar dificuldades emocionais e 
+                                vislumbrar novas possibilidades para lidar com situações difíceis.
+                            </p>
+                            <p>
+                                Acredito que toda transformação só acontece de maneira singular e verdadeira quando 
+                                a pessoa aceita quem realmente é. Por meio do meu trabalho, ofereço um ambiente de 
+                                acolhimento emocional que permite ao indivíduo se observar de maneiras inéditas 
+                                enquanto interage com aqueles ao seu redor.
+                            </p>
+                        </div>
+                        <a href="sobre.html" class="btn-primary inline-flex items-center space-x-2 mt-6">
+                            <span>Saiba Mais</span>
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section class="py-20 bg-neutral-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-neutral-900 mb-4">Serviços Oferecidos</h2>
+                    <p class="text-lg text-neutral-600 max-w-2xl mx-auto">
+                        Atendimento psicológico especializado com base na Terapia Cognitivo Comportamental
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Terapia Individual -->
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                        <div class="service-icon">
+                            <i data-lucide="user" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-semibold text-neutral-900 mb-4">Terapia Individual</h3>
+                        <p class="text-neutral-600 mb-6">
+                            Em um ambiente cheio de stress, dúvidas e medos, nossos pensamentos se tornam confusos. 
+                            A psicoterapia é o tratamento mais recomendado para ansiedade, depressão, síndrome do pânico e outros sintomas.
+                        </p>
+                        <a href="terapias.html#individual" class="text-primary hover:text-primary-dark font-medium inline-flex items-center space-x-2 group">
+                            <span>Saiba mais</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Terapia de Casal -->
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service-icon">
+                            <i data-lucide="heart" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-semibold text-neutral-900 mb-4">Terapia de Casal</h3>
+                        <p class="text-neutral-600 mb-6">
+                            Contribuir com a resolução dos conflitos, abrindo espaço para uma comunicação mais reflexiva 
+                            e assertiva, buscando um alinhamento entre as expectativas do casal.
+                        </p>
+                        <a href="terapias.html#casal" class="text-primary hover:text-primary-dark font-medium inline-flex items-center space-x-2 group">
+                            <span>Saiba mais</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Terapia Online -->
+                    <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service-icon">
+                            <i data-lucide="video" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-semibold text-neutral-900 mb-4">Terapia Online</h3>
+                        <p class="text-neutral-600 mb-6">
+                            Com a ajuda da tecnologia, a terapia online vem como uma alternativa mais acessível. 
+                            Sessões por vídeo chamada com todo o suporte necessário para seu processo terapêutico.
+                        </p>
+                        <a href="terapias.html#online" class="text-primary hover:text-primary-dark font-medium inline-flex items-center space-x-2 group">
+                            <span>Saiba mais</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold text-neutral-900 mb-4">Depoimentos</h2>
+                    <p class="text-lg text-neutral-600">O que meus pacientes dizem</p>
+                </div>
+                
+                <!-- Swiper Container -->
+                <div class="swiper testimonials-swiper" data-aos="fade-up" data-aos-delay="200">
+                    <div class="swiper-wrapper">
+                        <!-- Depoimento 1 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="flex items-center mb-4">
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                </div>
+                                <p class="text-neutral-700 mb-6 italic leading-relaxed">
+                                    "Excelente profissional, muito atenciosa, carinhosa, muito dedicada, realmente ama o que faz, 
+                                    e cuida dos pacientes de maneira excepcional, tive muita melhora desde o primeiro atendimento. 
+                                    O espaço muito aconchegante."
+                                </p>
+                                <div class="flex items-center">
+                                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+                                        <span class="text-primary font-semibold text-lg">P</span>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-neutral-900">P. R.</p>
+                                        <p class="text-sm text-neutral-600">Paciente</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 2 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="flex items-center mb-4">
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                </div>
+                                <p class="text-neutral-700 mb-6 italic leading-relaxed">
+                                    "Desde o primeiro momento muito atenciosa e simpática. Me senti extremamente confortável e segura, 
+                                    só tenho a agradecer pela atenção de todas as consultas, pelo acolhimento e carinho."
+                                </p>
+                                <div class="flex items-center">
+                                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+                                        <span class="text-primary font-semibold text-lg">L</span>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-neutral-900">L. M.</p>
+                                        <p class="text-sm text-neutral-600">Paciente</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 3 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="flex items-center mb-4">
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                </div>
+                                <p class="text-neutral-700 mb-6 italic leading-relaxed">
+                                    "Uma profissional excepcional, muito educada, carinhosa, atenciosa. 
+                                    Tive uma grande evolução desde o nosso primeiro atendimento ❤️."
+                                </p>
+                                <div class="flex items-center">
+                                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+                                        <span class="text-primary font-semibold text-lg">C</span>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-neutral-900">C. R.</p>
+                                        <p class="text-sm text-neutral-600">Paciente</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Depoimento 4 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card">
+                                <div class="flex items-center mb-4">
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                                </div>
+                                <p class="text-neutral-700 mb-6 italic leading-relaxed">
+                                    "Uma profissional maravilhosa, muito atenciosa desde o primeiro contato, carinhosa e muito competente. 
+                                    Parabéns Érica pelo trabalho, nos transmite muita segurança e conforto."
+                                </p>
+                                <div class="flex items-center">
+                                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center mr-4">
+                                        <span class="text-primary font-semibold text-lg">G</span>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-neutral-900">G. R.</p>
+                                        <p class="text-sm text-neutral-600">Paciente</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <div class="swiper-pagination mt-8"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-primary to-primary-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center" data-aos="zoom-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6">
+                    Pronto para Começar sua Jornada?
+                </h2>
+                <p class="text-xl mb-8 text-white/90">
+                    Agende sua consulta e dê o primeiro passo para uma vida mais equilibrada e saudável
+                </p>
+                <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                   target="_blank"
+                   class="inline-flex items-center space-x-2 bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-neutral-50 transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:scale-105">
+                    <i data-lucide="message-circle" class="w-6 h-6"></i>
+                    <span>Entrar em Contato via WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-4 gap-8 mb-8">
+                    <!-- Sobre -->
+                    <div>
+                        <h3 class="font-serif text-xl font-semibold mb-4">Érica Evangelista</h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">
+                            Psicóloga CRP 06/174139<br>
+                            Especialista em Terapia Cognitivo Comportamental
+                        </p>
+                    </div>
+                    
+                    <!-- Links Rápidos -->
+                    <div>
+                        <h3 class="font-semibold mb-4">Links Rápidos</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li><a href="index.html" class="text-neutral-400 hover:text-white transition-colors">Início</a></li>
+                            <li><a href="sobre.html" class="text-neutral-400 hover:text-white transition-colors">Sobre</a></li>
+                            <li><a href="terapias.html" class="text-neutral-400 hover:text-white transition-colors">Terapias</a></li>
+                            <li><a href="local.html" class="text-neutral-400 hover:text-white transition-colors">Local</a></li>
+                            <li><a href="contato.html" class="text-neutral-400 hover:text-white transition-colors">Contato</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Contato -->
+                    <div>
+                        <h3 class="font-semibold mb-4">Contato</h3>
+                        <ul class="space-y-2 text-sm text-neutral-400">
+                            <li class="flex items-start space-x-2">
+                                <i data-lucide="map-pin" class="w-4 h-4 mt-1 flex-shrink-0"></i>
+                                <span>Alameda Ver. João Cantarelli, 499<br>Artur Nogueira - SP</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="phone" class="w-4 h-4 flex-shrink-0"></i>
+                                <span>(19) 99159-9367</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Horários -->
+                    <div>
+                        <h3 class="font-semibold mb-4">Horário de Atendimento</h3>
+                        <p class="text-sm text-neutral-400">
+                            Segunda a Sexta<br>
+                            08:00 - 18:00
+                        </p>
+                        <p class="text-sm text-neutral-400 mt-2">
+                            Sábado<br>
+                            08:00 - 12:00
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="border-t border-neutral-800 pt-8 text-center text-sm text-neutral-400">
+                    <p>&copy; 2024 Érica Capato Evangelista - Psicóloga. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+       target="_blank"
+       class="whatsapp-float"
+       aria-label="Contato via WhatsApp">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

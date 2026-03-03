@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça os serviços de psicoterapia oferecidos: Terapia Individual, Terapia de Casal e Terapia Online. Atendimento baseado em TCC.">
+    <title>Terapias - Érica Evangelista | Psicóloga</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { DEFAULT: '#dd7e6b', dark: '#c96854', light: '#e89b8c' },
+                        secondary: { DEFAULT: '#E8B4B8', dark: '#D89BA0', light: '#F5D4D7' },
+                        accent: '#F4E4C1',
+                        neutral: { 50: '#FAFBFC', 100: '#F5F7FA', 200: '#E4E7EB', 300: '#CBD2D9', 400: '#9AA5B1', 500: '#7B8794', 600: '#616E7C', 700: '#52606D', 800: '#3E4C59', 900: '#2C3E50' }
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-neutral-900 bg-neutral-50">
+    
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                        <span class="text-white font-serif font-bold text-xl">E</span>
+                    </div>
+                    <div class="hidden md:block">
+                        <p class="font-serif font-semibold text-lg text-neutral-900">Érica Evangelista</p>
+                        <p class="text-xs text-neutral-600">Psicóloga CRP 06/174139</p>
+                    </div>
+                </a>
+                
+                <ul class="hidden md:flex items-center space-x-8">
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                    <li><a href="terapias.html" class="nav-link active">Terapias</a></li>
+                    <li><a href="local.html" class="nav-link">Local</a></li>
+                    <li><a href="contato.html" class="nav-link">Contato</a></li>
+                </ul>
+                
+                <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                   target="_blank" 
+                   class="hidden md:flex items-center space-x-2 bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+                    <i data-lucide="calendar" class="w-5 h-5"></i>
+                    <span class="font-medium">Agendar Consulta</span>
+                </a>
+                
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-neutral-100 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+            
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <ul class="space-y-3">
+                    <li><a href="index.html" class="mobile-nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="mobile-nav-link">Sobre</a></li>
+                    <li><a href="terapias.html" class="mobile-nav-link active">Terapias</a></li>
+                    <li><a href="local.html" class="mobile-nav-link">Local</a></li>
+                    <li><a href="contato.html" class="mobile-nav-link">Contato</a></li>
+                    <li>
+                        <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                           target="_blank" 
+                           class="flex items-center justify-center space-x-2 bg-primary text-white px-6 py-3 rounded-full w-full">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                            <span class="font-medium">Agendar Consulta</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-primary-light/20 via-secondary-light/20 to-accent/30">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <h1 class="font-serif text-5xl md:text-6xl font-bold text-neutral-900 mb-6">Serviços de Terapia</h1>
+                <p class="text-xl text-neutral-700 max-w-2xl mx-auto">
+                    Atendimento psicológico especializado baseado em Terapia Cognitivo Comportamental
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terapia Individual -->
+    <section id="individual" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div data-aos="fade-right">
+                        <div class="relative">
+                            <div class="absolute -inset-4 bg-gradient-to-r from-primary/20 to-secondary/20 rounded-3xl transform rotate-3"></div>
+                            <div class="rounded-2xl overflow-hidden shadow-xl h-full">
+                                <img src="images/terapia-individual.jpg" alt="Terapia Individual" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="bg-neutral-100 rounded-2xl p-8 h-96 items-center justify-center" style="display:none;">
+                                    <i data-lucide="user-check" class="w-32 h-32 text-primary/30"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div data-aos="fade-left">
+                        <div class="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                            Presencial e Online
+                        </div>
+                        <h2 class="font-serif text-4xl font-bold text-neutral-900 mb-6">Terapia Individual</h2>
+                        <div class="space-y-4 text-neutral-700 leading-relaxed mb-8">
+                            <p>
+                                Em um ambiente cheio de stress, dúvidas e medos, nossos pensamentos se tornam confusos 
+                                trazendo a ansiedade e atrapalhando nosso dia a dia e relacionamentos.
+                            </p>
+                            <p>
+                                Nesse momento sintomas como a <strong>depressão</strong>, <strong>síndrome do pânico</strong>, 
+                                <strong>compulsões alimentares</strong> ou diversos outros sintomas psicológicos podem surgir 
+                                e colocar nossa saúde mental e saúde física em risco.
+                            </p>
+                            <p>
+                                Por isso, a <strong>psicoterapia</strong> é o tratamento mais recomendado para ajudar você 
+                                a recuperar o equilíbrio emocional e a qualidade de vida.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-neutral-50 rounded-xl p-6 mb-8">
+                            <h3 class="font-semibold text-lg text-neutral-900 mb-4">Indicado para:</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Ansiedade e transtornos de ansiedade</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Depressão e alterações de humor</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Síndrome do pânico e fobias</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Estresse e burnout</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Autoconhecimento e desenvolvimento pessoal</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20sessão%20de%20Terapia%20Individual" 
+                           target="_blank"
+                           class="btn-primary inline-flex items-center space-x-2">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                            <span>Agendar Sessão</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terapia de Casal -->
+    <section id="casal" class="py-20 bg-neutral-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div data-aos="fade-right" class="order-2 md:order-1">
+                        <div class="inline-block bg-secondary/20 text-secondary-dark px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                            Presencial e Online
+                        </div>
+                        <h2 class="font-serif text-4xl font-bold text-neutral-900 mb-6">Terapia de Casal</h2>
+                        <div class="space-y-4 text-neutral-700 leading-relaxed mb-8">
+                            <p>
+                                O objetivo da Terapia de Casal é contribuir com a resolução dos conflitos, abrindo espaço 
+                                para uma comunicação mais reflexiva e assertiva, buscando um alinhamento entre as expectativas do casal.
+                            </p>
+                            <p>
+                                Ao perceber que você e o seu cônjuge não estão mais conseguindo dominar a relação e que a vida 
+                                de casal se tornou sinônimo de <strong>brigas</strong>, <strong>discussões</strong> e 
+                                <strong>desentendimentos</strong>, talvez seja o caso de buscar a Terapia de Casal.
+                            </p>
+                            <p>
+                                A terapia oferece um espaço seguro e neutro onde ambos podem expressar seus sentimentos, 
+                                compreender melhor um ao outro e desenvolver estratégias para fortalecer o relacionamento.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-white rounded-xl p-6 mb-8 shadow-sm">
+                            <h3 class="font-semibold text-lg text-neutral-900 mb-4">A terapia ajuda com:</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="heart" class="w-5 h-5 text-secondary-dark flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Melhoria na comunicação do casal</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="heart" class="w-5 h-5 text-secondary-dark flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Resolução de conflitos recorrentes</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="heart" class="w-5 h-5 text-secondary-dark flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Reconstrução da confiança</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="heart" class="w-5 h-5 text-secondary-dark flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Alinhamento de expectativas</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="heart" class="w-5 h-5 text-secondary-dark flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Fortalecimento do vínculo afetivo</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20sessão%20de%20Terapia%20de%20Casal" 
+                           target="_blank"
+                           class="btn-primary inline-flex items-center space-x-2">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                            <span>Agendar Sessão</span>
+                        </a>
+                    </div>
+                    
+                    <div data-aos="fade-left" class="order-1 md:order-2">
+                        <div class="relative">
+                            <div class="absolute -inset-4 bg-gradient-to-r from-secondary/20 to-primary/20 rounded-3xl transform -rotate-3"></div>
+                            <div class="relative bg-gradient-to-br from-secondary to-secondary-dark rounded-3xl p-12 h-96 flex items-center justify-center">
+                                <i data-lucide="heart" class="w-32 h-32 text-white"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terapia Online -->
+    <section id="online" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div data-aos="fade-right">
+                        <div class="relative">
+                            <div class="absolute -inset-4 bg-gradient-to-r from-primary/20 to-accent/40 rounded-3xl transform rotate-3"></div>
+                            <div class="rounded-2xl overflow-hidden shadow-xl h-full">
+                                <img src="images/terapia-online.jpg" alt="Terapia Online" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="bg-neutral-100 rounded-2xl p-8 h-96 items-center justify-center" style="display:none;">
+                                    <i data-lucide="video" class="w-32 h-32 text-primary/30"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div data-aos="fade-left">
+                        <div class="inline-block bg-accent/50 text-primary-dark px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                            Atendimento Remoto
+                        </div>
+                        <h2 class="font-serif text-4xl font-bold text-neutral-900 mb-6">Terapia Online</h2>
+                        <div class="space-y-4 text-neutral-700 leading-relaxed mb-8">
+                            <p>
+                                Com a ajuda da tecnologia e da internet, a terapia online vem como uma alternativa e uma 
+                                forma mais acessível para os pacientes fazerem as suas sessões de terapia.
+                            </p>
+                            <p>
+                                A terapia online é basicamente sessões de terapia, orientações e aconselhamentos psicológicos 
+                                realizados em plataformas de vídeo chamadas, utilizando a internet.
+                            </p>
+                            <p>
+                                Além das vídeo chamadas com o psicólogo, o paciente ainda pode ter o apoio do profissional 
+                                trocando mensagens de texto ou e-mails quando necessário.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-neutral-50 rounded-xl p-6 mb-8">
+                            <h3 class="font-semibold text-lg text-neutral-900 mb-4">Vantagens da Terapia Online:</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Conforto de fazer terapia de casa</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Economia de tempo com deslocamento</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Flexibilidade de horários</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Mesma qualidade do atendimento presencial</span>
+                                </li>
+                                <li class="flex items-start space-x-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-primary flex-shrink-0 mt-0.5"></i>
+                                    <span class="text-neutral-700">Ideal para quem mora longe ou tem mobilidade reduzida</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20sessão%20de%20Terapia%20Online" 
+                           target="_blank"
+                           class="btn-primary inline-flex items-center space-x-2">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                            <span>Agendar Sessão Online</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section class="py-20 bg-neutral-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-neutral-900 mb-12 text-center" data-aos="fade-up">
+                    Como Funciona o Processo Terapêutico
+                </h2>
+                
+                <div class="space-y-6">
+                    <div class="bg-white rounded-xl p-6 shadow-sm" data-aos="fade-up" data-aos-delay="0">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-white font-bold text-lg">1</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">Primeiro Contato</h3>
+                                <p class="text-neutral-600">
+                                    Entre em contato via WhatsApp ou formulário para agendar sua primeira consulta. 
+                                    Vamos conversar sobre suas necessidades e expectativas.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-white font-bold text-lg">2</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">Avaliação Inicial</h3>
+                                <p class="text-neutral-600">
+                                    Na primeira sessão, faremos uma avaliação completa para entender sua história, 
+                                    demandas e objetivos terapêuticos.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-white font-bold text-lg">3</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">Plano Terapêutico</h3>
+                                <p class="text-neutral-600">
+                                    Juntos, construiremos um plano de tratamento personalizado, definindo metas e 
+                                    estratégias baseadas em TCC.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-sm" data-aos="fade-up" data-aos-delay="300">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-white font-bold text-lg">4</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">Sessões Regulares</h3>
+                                <p class="text-neutral-600">
+                                    As sessões acontecem semanalmente, com duração de 50 minutos, onde trabalharemos 
+                                    seus desafios e acompanharemos sua evolução.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-sm" data-aos="fade-up" data-aos-delay="400">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <span class="text-white font-bold text-lg">5</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">Acompanhamento Contínuo</h3>
+                                <p class="text-neutral-600">
+                                    Avaliamos constantemente seu progresso e ajustamos as estratégias conforme necessário, 
+                                    sempre focando em seus objetivos e bem-estar.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-neutral-900 mb-12 text-center" data-aos="fade-up">
+                    Perguntas Frequentes
+                </h2>
+                
+                <div class="space-y-4">
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="0">
+                        <div class="accordion-header">
+                            <h3 class="font-semibold text-neutral-900">Quanto tempo dura cada sessão?</h3>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-neutral-600 accordion-icon transition-transform"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Cada sessão tem duração de 50 minutos, seguindo o padrão profissional de atendimento psicológico.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="accordion-header">
+                            <h3 class="font-semibold text-neutral-900">Com que frequência devo fazer terapia?</h3>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-neutral-600 accordion-icon transition-transform"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Recomenda-se sessões semanais para melhores resultados. Em alguns casos, pode-se ajustar 
+                                a frequência conforme a necessidade e evolução do paciente.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="accordion-header">
+                            <h3 class="font-semibold text-neutral-900">A terapia online é tão eficaz quanto a presencial?</h3>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-neutral-600 accordion-icon transition-transform"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Sim! Estudos comprovam que a terapia online tem a mesma eficácia que a presencial. 
+                                O importante é ter um ambiente tranquilo e conexão estável de internet.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="accordion-header">
+                            <h3 class="font-semibold text-neutral-900">Quanto tempo dura o tratamento?</h3>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-neutral-600 accordion-icon transition-transform"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                A duração varia conforme cada caso. A TCC é uma abordagem focada em objetivos, 
+                                geralmente com resultados visíveis em médio prazo. Avaliaremos juntos sua evolução.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="accordion-header">
+                            <h3 class="font-semibold text-neutral-900">Aceita convênio?</h3>
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-neutral-600 accordion-icon transition-transform"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                Entre em contato para verificar as opções de pagamento e possibilidades de reembolso 
+                                pelo seu plano de saúde.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-primary to-primary-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center" data-aos="zoom-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6">
+                    Pronto para Começar?
+                </h2>
+                <p class="text-xl mb-8 text-white/90">
+                    Agende sua primeira consulta e dê o primeiro passo para uma vida mais equilibrada
+                </p>
+                <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                   target="_blank"
+                   class="inline-flex items-center space-x-2 bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-neutral-50 transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:scale-105">
+                    <i data-lucide="message-circle" class="w-6 h-6"></i>
+                    <span>Entrar em Contato via WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-4 gap-8 mb-8">
+                    <div>
+                        <h3 class="font-serif text-xl font-semibold mb-4">Érica Evangelista</h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">
+                            Psicóloga CRP 06/174139<br>
+                            Especialista em Terapia Cognitivo Comportamental
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Links Rápidos</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li><a href="index.html" class="text-neutral-400 hover:text-white transition-colors">Início</a></li>
+                            <li><a href="sobre.html" class="text-neutral-400 hover:text-white transition-colors">Sobre</a></li>
+                            <li><a href="terapias.html" class="text-neutral-400 hover:text-white transition-colors">Terapias</a></li>
+                            <li><a href="local.html" class="text-neutral-400 hover:text-white transition-colors">Local</a></li>
+                            <li><a href="contato.html" class="text-neutral-400 hover:text-white transition-colors">Contato</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Contato</h3>
+                        <ul class="space-y-2 text-sm text-neutral-400">
+                            <li class="flex items-start space-x-2">
+                                <i data-lucide="map-pin" class="w-4 h-4 mt-1 flex-shrink-0"></i>
+                                <span>Alameda Ver. João Cantarelli, 499<br>Artur Nogueira - SP</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="phone" class="w-4 h-4 flex-shrink-0"></i>
+                                <span>(19) 99159-9367</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Horário de Atendimento</h3>
+                        <p class="text-sm text-neutral-400">
+                            Segunda a Sexta<br>
+                            08:00 - 18:00
+                        </p>
+                        <p class="text-sm text-neutral-400 mt-2">
+                            Sábado<br>
+                            08:00 - 12:00
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="border-t border-neutral-800 pt-8 text-center text-sm text-neutral-400">
+                    <p>&copy; 2024 Érica Capato Evangelista - Psicóloga. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+       target="_blank"
+       class="whatsapp-float"
+       aria-label="Contato via WhatsApp">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Localização da Clínica AS Concept em Artur Nogueira/SP. Alameda Ver. João Cantarelli, 499 - Nova Artur. Veja como chegar.">
+    <title>Local - Clínica AS Concept | Érica Evangelista</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { DEFAULT: '#dd7e6b', dark: '#c96854', light: '#e89b8c' },
+                        secondary: { DEFAULT: '#E8B4B8', dark: '#D89BA0', light: '#F5D4D7' },
+                        accent: '#F4E4C1',
+                        neutral: { 50: '#FAFBFC', 100: '#F5F7FA', 200: '#E4E7EB', 300: '#CBD2D9', 400: '#9AA5B1', 500: '#7B8794', 600: '#616E7C', 700: '#52606D', 800: '#3E4C59', 900: '#2C3E50' }
+                    },
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-neutral-900 bg-neutral-50">
+    
+    <!-- Header -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                        <span class="text-white font-serif font-bold text-xl">E</span>
+                    </div>
+                    <div class="hidden md:block">
+                        <p class="font-serif font-semibold text-lg text-neutral-900">Érica Evangelista</p>
+                        <p class="text-xs text-neutral-600">Psicóloga CRP 06/174139</p>
+                    </div>
+                </a>
+                
+                <ul class="hidden md:flex items-center space-x-8">
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                    <li><a href="terapias.html" class="nav-link">Terapias</a></li>
+                    <li><a href="local.html" class="nav-link active">Local</a></li>
+                    <li><a href="contato.html" class="nav-link">Contato</a></li>
+                </ul>
+                
+                <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                   target="_blank" 
+                   class="hidden md:flex items-center space-x-2 bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+                    <i data-lucide="calendar" class="w-5 h-5"></i>
+                    <span class="font-medium">Agendar Consulta</span>
+                </a>
+                
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-neutral-100 transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+            
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <ul class="space-y-3">
+                    <li><a href="index.html" class="mobile-nav-link">Início</a></li>
+                    <li><a href="sobre.html" class="mobile-nav-link">Sobre</a></li>
+                    <li><a href="terapias.html" class="mobile-nav-link">Terapias</a></li>
+                    <li><a href="local.html" class="mobile-nav-link active">Local</a></li>
+                    <li><a href="contato.html" class="mobile-nav-link">Contato</a></li>
+                    <li>
+                        <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                           target="_blank" 
+                           class="flex items-center justify-center space-x-2 bg-primary text-white px-6 py-3 rounded-full w-full">
+                            <i data-lucide="calendar" class="w-5 h-5"></i>
+                            <span class="font-medium">Agendar Consulta</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 bg-gradient-to-br from-primary-light/20 via-secondary-light/20 to-accent/30">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <h1 class="font-serif text-5xl md:text-6xl font-bold text-neutral-900 mb-6">Localização</h1>
+                <p class="text-xl text-neutral-700 max-w-2xl mx-auto">
+                    Clínica AS Concept - Espaço acolhedor e confortável para seu atendimento
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Informações da Clínica -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-start mb-16">
+                    <div data-aos="fade-right">
+                        <h2 class="font-serif text-4xl font-bold text-neutral-900 mb-6">Clínica AS Concept</h2>
+                        <p class="text-lg text-neutral-700 mb-8 leading-relaxed">
+                            O consultório está localizado na Clínica AS Concept, um espaço moderno e acolhedor, 
+                            pensado para proporcionar conforto e privacidade durante seu atendimento psicológico.
+                        </p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="map-pin" class="w-6 h-6 text-primary"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900 mb-1">Endereço</h3>
+                                    <p class="text-neutral-600">
+                                        Alameda Ver. João Cantarelli, 499<br>
+                                        Nova Artur, Artur Nogueira - SP<br>
+                                        CEP: 13162-050
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="phone" class="w-6 h-6 text-primary"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900 mb-1">Telefone</h3>
+                                    <p class="text-neutral-600">(19) 99159-9367</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="clock" class="w-6 h-6 text-primary"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900 mb-1">Horário de Atendimento</h3>
+                                    <p class="text-neutral-600">
+                                        Segunda a Sexta: 08:00 - 18:00<br>
+                                        Sábado: 08:00 - 12:00
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i data-lucide="car" class="w-6 h-6 text-primary"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900 mb-1">Estacionamento</h3>
+                                    <p class="text-neutral-600">Estacionamento disponível no local</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Alameda+Ver.+João+Cantarelli,+499,+Artur+Nogueira+-+SP" 
+                               target="_blank"
+                               class="btn-primary inline-flex items-center justify-center space-x-2">
+                                <i data-lucide="navigation" class="w-5 h-5"></i>
+                                <span>Como Chegar</span>
+                            </a>
+                            <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                               target="_blank"
+                               class="btn-secondary inline-flex items-center justify-center space-x-2">
+                                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                <span>Entrar em Contato</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div data-aos="fade-left">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="rounded-xl overflow-hidden shadow-lg bg-neutral-100">
+                                <img src="images/clinica-foto-1.jpg" alt="Clínica AS Concept" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                            </div>
+                            <div class="rounded-xl overflow-hidden shadow-lg bg-neutral-100">
+                                <img src="images/clinica-foto-2.jpg" alt="Clínica AS Concept" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                            </div>
+                            <div class="rounded-xl overflow-hidden shadow-lg bg-neutral-100">
+                                <img src="images/clinica-foto-3.jpg" alt="Clínica AS Concept" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                            </div>
+                            <div class="rounded-xl overflow-hidden shadow-lg bg-neutral-100">
+                                <img src="images/clinica-foto-4.jpg" alt="Clínica AS Concept" class="w-full h-48 object-cover" onerror="this.style.display='none'">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa -->
+                <div data-aos="fade-up">
+                    <h3 class="font-serif text-2xl font-bold text-neutral-900 mb-6 text-center">Localização no Mapa</h3>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.5!2d-47.1786!3d-22.5733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDM0JzIzLjkiUyA0N8KwMTAnNDMuMCJX!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características do Espaço -->
+    <section class="py-20 bg-neutral-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-neutral-900 mb-12 text-center" data-aos="fade-up">
+                    Características do Espaço
+                </h2>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="info-card text-center" data-aos="fade-up" data-aos-delay="0">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="shield-check" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-neutral-900 mb-2">Privacidade</h3>
+                        <p class="text-neutral-600 text-sm">
+                            Consultório com total privacidade e sigilo profissional garantido
+                        </p>
+                    </div>
+                    
+                    <div class="info-card text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="sofa" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-neutral-900 mb-2">Conforto</h3>
+                        <p class="text-neutral-600 text-sm">
+                            Ambiente acolhedor e confortável para seu bem-estar
+                        </p>
+                    </div>
+                    
+                    <div class="info-card text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="wifi" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-neutral-900 mb-2">Conectividade</h3>
+                        <p class="text-neutral-600 text-sm">
+                            Wi-Fi disponível para atendimentos online quando necessário
+                        </p>
+                    </div>
+                    
+                    <div class="info-card text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="accessibility" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-neutral-900 mb-2">Acessibilidade</h3>
+                        <p class="text-neutral-600 text-sm">
+                            Espaço adaptado para pessoas com mobilidade reduzida
+                        </p>
+                    </div>
+                    
+                    <div class="info-card text-center" data-aos="fade-up" data-aos-delay="400">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="coffee" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-neutral-900 mb-2">Recepção</h3>
+                        <p class="text-neutral-600 text-sm">
+                            Sala de espera confortável com café e água disponíveis
+                        </p>
+                    </div>
+                    
+                    <div class="info-card text-center" data-aos="fade-up" data-aos-delay="500">
+                        <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i data-lucide="thermometer" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-neutral-900 mb-2">Climatização</h3>
+                        <p class="text-neutral-600 text-sm">
+                            Ambiente climatizado para seu conforto em todas as estações
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Chegar -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-neutral-900 mb-12 text-center" data-aos="fade-up">
+                    Como Chegar
+                </h2>
+                
+                <div class="space-y-6">
+                    <div class="bg-neutral-50 rounded-xl p-6" data-aos="fade-up" data-aos-delay="0">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="car" class="w-6 h-6 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">De Carro</h3>
+                                <p class="text-neutral-600 mb-3">
+                                    A clínica está localizada na Alameda Ver. João Cantarelli, no bairro Nova Artur. 
+                                    Há estacionamento disponível no local.
+                                </p>
+                                <a href="https://www.google.com/maps/dir/?api=1&destination=Alameda+Ver.+João+Cantarelli,+499,+Artur+Nogueira+-+SP" 
+                                   target="_blank"
+                                   class="text-primary hover:text-primary-dark font-medium inline-flex items-center space-x-2">
+                                    <span>Ver rotas no Google Maps</span>
+                                    <i data-lucide="external-link" class="w-4 h-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-neutral-50 rounded-xl p-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="bus" class="w-6 h-6 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">Transporte Público</h3>
+                                <p class="text-neutral-600">
+                                    Há pontos de ônibus próximos à clínica. Entre em contato para informações 
+                                    sobre as linhas que atendem a região.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-neutral-50 rounded-xl p-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="video" class="w-6 h-6 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-neutral-900 mb-2">Atendimento Online</h3>
+                                <p class="text-neutral-600 mb-3">
+                                    Também oferecemos atendimento online para sua comodidade. Você pode fazer 
+                                    terapia de qualquer lugar com a mesma qualidade do atendimento presencial.
+                                </p>
+                                <a href="terapias.html#online" class="text-primary hover:text-primary-dark font-medium inline-flex items-center space-x-2">
+                                    <span>Saiba mais sobre terapia online</span>
+                                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-primary to-primary-dark text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center" data-aos="zoom-in">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6">
+                    Agende sua Visita
+                </h2>
+                <p class="text-xl mb-8 text-white/90">
+                    Entre em contato e conheça nosso espaço acolhedor
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+                       target="_blank"
+                       class="inline-flex items-center justify-center space-x-2 bg-white text-primary px-8 py-4 rounded-full font-semibold text-lg hover:bg-neutral-50 transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:scale-105">
+                        <i data-lucide="message-circle" class="w-6 h-6"></i>
+                        <span>Entrar em Contato</span>
+                    </a>
+                    <a href="contato.html"
+                       class="inline-flex items-center justify-center space-x-2 bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white/10 transition-all duration-300">
+                        <i data-lucide="mail" class="w-6 h-6"></i>
+                        <span>Formulário de Contato</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-neutral-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-4 gap-8 mb-8">
+                    <div>
+                        <h3 class="font-serif text-xl font-semibold mb-4">Érica Evangelista</h3>
+                        <p class="text-neutral-400 text-sm leading-relaxed">
+                            Psicóloga CRP 06/174139<br>
+                            Especialista em Terapia Cognitivo Comportamental
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Links Rápidos</h3>
+                        <ul class="space-y-2 text-sm">
+                            <li><a href="index.html" class="text-neutral-400 hover:text-white transition-colors">Início</a></li>
+                            <li><a href="sobre.html" class="text-neutral-400 hover:text-white transition-colors">Sobre</a></li>
+                            <li><a href="terapias.html" class="text-neutral-400 hover:text-white transition-colors">Terapias</a></li>
+                            <li><a href="local.html" class="text-neutral-400 hover:text-white transition-colors">Local</a></li>
+                            <li><a href="contato.html" class="text-neutral-400 hover:text-white transition-colors">Contato</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Contato</h3>
+                        <ul class="space-y-2 text-sm text-neutral-400">
+                            <li class="flex items-start space-x-2">
+                                <i data-lucide="map-pin" class="w-4 h-4 mt-1 flex-shrink-0"></i>
+                                <span>Alameda Ver. João Cantarelli, 499<br>Artur Nogueira - SP</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <i data-lucide="phone" class="w-4 h-4 flex-shrink-0"></i>
+                                <span>(19) 99159-9367</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold mb-4">Horário de Atendimento</h3>
+                        <p class="text-sm text-neutral-400">
+                            Segunda a Sexta<br>
+                            08:00 - 18:00
+                        </p>
+                        <p class="text-sm text-neutral-400 mt-2">
+                            Sábado<br>
+                            08:00 - 12:00
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="border-t border-neutral-800 pt-8 text-center text-sm text-neutral-400">
+                    <p>&copy; 2024 Érica Capato Evangelista - Psicóloga. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://api.whatsapp.com/send?phone=5519991599367&text=Olá,%20gostaria%20de%20agendar%20uma%20consulta" 
+       target="_blank"
+       class="whatsapp-float"
+       aria-label="Contato via WhatsApp">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
